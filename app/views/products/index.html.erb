@@ -1,0 +1,16 @@
+
+<h1><%= t "hello" %></h1>  <%#to mu je ovo The translate or t helper in our views looks up a translation by name and returns the text for the current locale.  %>
+
+<%= link_to "New Product", new_product_path if authenticated? %>
+
+<div id="products">
+  <% @products.each do |product| %>
+    <div>
+
+      <a href="/products/<%= product.id %> ">
+        <%= product.name %>
+      </a>
+
+    </div>
+  <% end %>
+</div>

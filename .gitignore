@@ -1,0 +1,6 @@
+/log/*
+/tmp/*
+/db/*.sqlite3
+/config/database.yml
+/node_modules
+/.env

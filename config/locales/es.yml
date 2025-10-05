@@ -1,0 +1,7 @@
+# ovaj fajl sam kreirao zbog promene jezika, kako radi treba dodatno ispitati
+
+es:
+  hello: "Hola mundo"
+  products:
+    index:
+      title: "Productos"
